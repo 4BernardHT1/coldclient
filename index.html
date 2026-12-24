@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ColdClient - Minecraft launcher for Windows</title>
+<meta name="description" content="A free Minecraft: Java Edition launcher with Fabric mods, server plugins and crash repair. Windows 10 and 11.">
+<meta name="theme-color" content="#161718">
+<meta property="og:title" content="ColdClient">
+<meta property="og:description" content="A free Minecraft: Java Edition launcher for Windows.">
+<meta property="og:image" content="https://4bernardht1.github.io/coldclient/img/home.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/jersey-15-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="#top"><img src="img/icon.png" alt="" width="28" height="28">ColdClient</a>
+  <nav aria-label="Main"><a href="#game">In game</a><a href="#crashes">Crashes</a><a href="#servers">Servers</a><a href="#screens">Screenshots</a><a href="#faq">FAQ</a></nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <h1>ColdClient</h1>
+      <p class="lead">A Minecraft: Java Edition launcher for Windows. It installs Fabric and the mods you pick, replaces the game’s menus, and can repair common mod crashes.</p>
+      <div class="dl">
+        <a class="btn" data-dl href="https://github.com/4BernardHT1/coldclient/releases/latest/download/ColdClient-Setup.exe">Download for Windows</a>
+        <a class="alt" data-dl href="https://github.com/4BernardHT1/coldclient/releases/latest/download/ColdClient-Portable.zip">or the portable zip</a>
+      </div>
+      <p class="fine">Version <span data-version>1.0.1</span>, <span data-size>115 MB</span>. Free. Windows 10 or 11. You need to own Minecraft.</p>
+      <img class="app" src="img/home.jpg" width="1200" height="790" alt="ColdClient’s home page: Minecraft versions stacked as layers of blocks, with a Launch button below">
+    </div>
+  </section>
+
+  <section class="wrap" id="game">
+    <h2>In the game</h2>
+    <p class="text">On 26.4.1 the title screen, Esc menu, settings, world list and inventory are all redrawn. Right Shift opens ColdClient’s own settings: crosshair, hitboxes, particles, weather, time of day, name tags and toggle sprint.</p>
+    <img src="img/game-home.jpg" width="1280" height="720" loading="lazy" alt="Title screen in Minecraft with a play panel on the left and the player in an ice cave">
+    <div class="pair">
+      <figure><img src="img/game-pause.jpg" width="1280" height="720" loading="lazy" alt="The Esc menu as a column on the left side"><figcaption>Esc menu</figcaption></figure>
+      <figure><img src="img/game-client.jpg" width="1280" height="720" loading="lazy" alt="The crosshair page of the ColdClient settings"><figcaption>ColdClient settings, crosshair page</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="wrap two" id="crashes">
+    <div>
+      <h2>When the game crashes</h2>
+      <p>ColdClient reads the crash log and tells you what went wrong and which mod did it. <b>Auto Fix</b> then does the repair:</p>
+      <ul><li>installs a mod that is missing</li><li>updates a mod that is out of date</li><li>downloads a broken file again</li><li>changes the memory setting</li><li>turns off a mod that cannot work</li></ul>
+      <p>It never deletes a mod, so you can turn it back on.</p>
+    </div>
+    <img src="img/crash.jpg" width="1200" height="790" loading="lazy" alt="A crash report naming the missing mod, with an Auto Fix button">
+  </section>
+
+  <section class="wrap two flip" id="servers">
+    <div>
+      <h2>Servers and plugins</h2>
+      <p>Make a Paper server that runs on your own PC, with a console and player list in the launcher. You can start with a set of plugins:</p>
+      <dl><dt>Survival</dt><dd>homes, land claims, rollback</dd><dt>Creative</dt><dd>WorldEdit, protected areas, several worlds</dd><dt>Public</dt><dd>anti-cheat, holograms, older clients</dd></dl>
+      <p>If your server is hosted somewhere else, search for plugins here and download the files.</p>
+    </div>
+    <img src="img/plugins.jpg" width="1200" height="790" loading="lazy" alt="The Plugins page with search, categories and a list of plugins">
+  </section>
+
+  <section class="wrap" id="screens">
+    <h2>Screenshots</h2>
+    <div class="tabs" role="tablist" aria-label="Screenshots"></div>
+    <img id="shot" src="img/versions.jpg" width="1200" height="790" loading="lazy" alt="">
+  </section>
+
+  <section class="wrap" id="faq">
+    <h2>FAQ</h2>
+    <details><summary>Do I need to own Minecraft?</summary><p>Yes. You sign in with the Microsoft account that owns Minecraft: Java Edition. You type your password on Microsoft’s own page, so ColdClient never sees it.</p></details>
+    <details><summary>Windows says “Windows protected your PC”</summary><p>Windows shows this for apps without a paid signing certificate, and ColdClient does not have one. If you downloaded it from this site, choose More info, then Run anyway.</p></details>
+    <details><summary>Where do mods and plugins come from?</summary><p>Modrinth. Each file is checked against the hash Modrinth lists for it. Servers use Paper, downloaded from PaperMC.</p></details>
+    <details><summary>Does it change my normal .minecraft folder?</summary><p>No. ColdClient has its own folder. It can copy your worlds and settings from .minecraft, and the originals are not changed.</p></details>
+    <details><summary>Which versions have the new menus?</summary><p>26.4.1 with Fabric. Other versions start with Minecraft’s own menus. You can turn the menus off in the Mods list.</p></details>
+    <details><summary>A mod is missing on the newest version</summary><p>Its author has not updated it yet. ColdClient skips it and adds it when an update is out.</p></details>
+    <details><summary>The launcher is slow on my PC</summary><p>Lower the background quality or turn off animations in Settings, under Appearance.</p></details>
+  </section>
+</main>
+
+<footer><div class="wrap">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</div></footer>
+<script src="site.js"></script>
+</body>
+</html>
